@@ -107,6 +107,6 @@ DoorDash is the dominant delivery platform and its lead is widening. Its share o
 ## Files in this Repository
 
 - `revenue_analysis.twbx` — Tableau workbook (packaged)
-- `March - May Revenue.xlsx` — Daily sales data, daily weather data, and monthly platform order and revenue data
-- `queries.sql` — SQL equivalents of the Tableau aggregations
+- `March_May_Revenue.xlsx` — Daily sales data, daily weather data, and monthly platform order and revenue data
+- `Restaurant_Revenue.sql` — SQL equivalents of the Tableau aggregations
 - `screenshots/` — Dashboard visuals

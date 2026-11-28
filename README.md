@@ -26,7 +26,7 @@ Each daily record includes revenue and order counts split by channel, daily weat
 
 ## Approach
 
-Raw POS exports were cleaned and structured in Excel, then joined to daily weather data on date. Analysis and visualization were built in Tableau, using calculated fields to derive weather categories, holiday flags, and a day-of-week deviation-from-average measure. The equivalent aggregation logic is reproduced in SQL (`queries.sql`) to document the analytical steps independently of the Tableau workbook. The emphasis throughout is on analytical reasoning — isolating which signals matter and which don't — rather than technical complexity.
+Raw POS exports were cleaned and structured in Excel, then joined to daily weather data on date. Analysis and visualization were built in Tableau, using calculated fields to derive weather categories, holiday flags, and a day-of-week deviation-from-average measure. The equivalent aggregation logic is reproduced in SQL (`Restaurant_Revenue.sql`) to document the analytical steps independently of the Tableau workbook. The emphasis throughout is on analytical reasoning — isolating which signals matter and which don't — rather than technical complexity.
 
 ## Key Findings
 
@@ -98,7 +98,7 @@ DoorDash is the dominant delivery platform and its lead is widening. Its share o
 
 - **Tableau Public** — visualization and dashboards
 - **Excel** — data cleaning and preparation
-- **SQL** — aggregation logic (see `queries.sql`)
+- **SQL** — aggregation logic (see 'Restaurant_Revenue.sql')
 
 ## Live Dashboard
 
